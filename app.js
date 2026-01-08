@@ -103,7 +103,6 @@ function capitalizeWords(str) {
   return result.join(' ');
 }
 
-// Example
 console.log(capitalizeWords('hello world')); // Hello World
 
 // Problem 9: Find the Factorial of a Number
@@ -116,7 +115,6 @@ function factorial(num) {
   return result;
 }
 
-// Example
 console.log(factorial(5)); // 120
 
 // Problem 10: Ping-Pong Challenge

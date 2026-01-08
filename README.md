@@ -37,7 +37,7 @@ I have explained **5 selected problems** in a screen-recorded video with voice-o
 * Step-by-step logic
 * Why specific conditions and loops are used
 
-Have A Look: Drive Link - 
+Have A Look: Drive Link - https://drive.google.com/file/d/1zdp9c7h4y9YBRfECc5-1Th8IMb6aKi4p/view?usp=sharing
 
 The focus is on **logic clarity**, not just short code.
 
